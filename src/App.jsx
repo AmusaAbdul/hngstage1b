@@ -1,12 +1,11 @@
 import TodoMainCard from './component/todoMainCard'
 import './App.css'
 
-function App() {
 
+
+function App() {
   return (
-    <>
-        <TodoMainCard />
-    </>
+    <TodoMainCard /> 
   )
 }
 
